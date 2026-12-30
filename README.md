@@ -7,7 +7,7 @@
   </a>
 </p>
 
-In my [VTXO simulations](https://github.com/Rpirayesh/VTXO-GNC), one spacecraft carries an X-ray telescope’s lens and another carries its detector a kilometer away. I design controllers to keep them aligned and study how the same methods help [underwater robots](https://arxiv.org/abs/2509.15491) hold formation in changing currents.
+In my [VTXO simulations](https://github.com/Rpirayesh/VTXO-GNC), two spacecraft a kilometer apart act as one X-ray telescope. I design controllers to keep them aligned and test the same approach with [underwater robots](https://arxiv.org/abs/2509.15491) in changing currents.
 
 <p align="center">
   <a href="https://rpirayesh.github.io/#simulation"><picture><source media="(max-width: 659px)" srcset="assets/drones-small.webp"><img width="49%" src="assets/drones.webp" alt="Replay the simulated paths of 32 drones through a maze in 3D"></picture></a>
